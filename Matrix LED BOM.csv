@@ -1,0 +1,16 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Footprint,Datasheet
+"C1,C5",2,10 µF,,,,Capacitor_SMD:C_0805_2012Metric,
+"C2,C3",2,22 µF,,,,Capacitor_SMD:C_0805_2012Metric,
+C4,1,100 nF,,,,Capacitor_SMD:C_0805_2012Metric,
+"D1,D2,D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13,D14,D15,D16,D17,D18,D19,D20,D21,D22,D23,D24,D25,D26,D27,D28,D29,D30,D31,D32,D33,D34,D35,D36,D37,D38,D39,D40,D41,D42,D43,D44,D45,D46,D47,D48,D49,D50,D51,D52,D53,D54,D55,D56,D57,D58,D59,D60,D61,D62,D63,D64",64,LED,,,,LED_SMD:LED_Everlight-SMD3528_3.5x2.8mm_67-21ST,
+D65,1,D_Schottky,,,,Diode_SMD:D_SMA,
+D66,1,Power LED,,,,LED_SMD:LED_0201_0603Metric_Pad0.64x0.40mm_HandSolder,
+L1,1,1 µH,,,,Inductor_SMD:L_Sunlord_SWPA8040S,
+R1,1,9.53,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+R2,1,732 k,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+R3,1,100 k,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+R4,1,1K,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+SW1,1,SW_Push,,,,Button_Switch_SMD:SW_SPST_TL3342,
+U2,1,MOUDLE-SEEEDUINO-XIAO,,,,my footprints:XIAO-Generic-Hybrid-14P-2.54-21X17.8MM,
+U3,1,TPS61023DRLR,,,,TPS61023DRLR:SOT563-ORI,
+Ue1,1,MAX7219,,,,Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm,https://datasheets.maximintegrated.com/en/ds/MAX7219-MAX7221.pdf
