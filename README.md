@@ -5,7 +5,7 @@
 A supper easy and cheap to make display with 64 LEDs to use it- write a code in C++ and flash it onto the RP2040.  
 2 layered PCB makes it supper cheap and the parts used in it are also very easy to source, the entire build closing within 10-15$  
 ## Bill of material 
-see the BOM file, it has the necessary component list with 
+see the BOM file, it has the necessary component list with values  
 
 ## Instructions: 
 Solder the components carefully as the small components like capacitors or resistors can be damanged from high heat for prolonged time 
