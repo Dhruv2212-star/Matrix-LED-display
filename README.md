@@ -1,9 +1,24 @@
-# What is it? 
-A simple 8x8 LED arrangment that uses MAX7219 LED driver to controll each LED individualy and uses RP2040 to store the code and  
-send the data to Driver to create the image
-# How to use it?
-write a code in C++ and flash it onto the RP2040 to create the paterns onto the LED matrix 
+# Martix LED Display 
+**8x8 LED arranged to display a number/character or whatever you want!**  
 
-**Images**  
-<img width="531" height="463" alt="3D view of PCB" src="https://github.com/user-attachments/assets/a2e9a33e-c516-4fea-9d2f-660c2a6dfb2d" />
+# What is it and how to use it?
+A supper easy and cheap to make display with 64 LEDs to use it- write a code in C++ and flash it onto the RP2040.  
+2 layered PCB makes it supper cheap and the parts used in it are also very easy to source, the entire build closing within 10-15$  
+## Bill of material 
+see the BOM file, it has the necessary component list with 
+
+## Instructions: 
+Solder the components carefully as the small components like capacitors or resistors can be damanged from high heat for prolonged time 
+## Schematic 
+
+<img width="877" height="544" alt="schematic" src="https://github.com/user-attachments/assets/92467ec2-c7d9-48b8-9b36-48db5423cf30" />
+
+## Gerber view 
+
 <img width="452" height="396" alt="PCB" src="https://github.com/user-attachments/assets/fae80aba-a09c-490c-86da-a13df4aa74bf" />
+
+## Assembly render  
+
+
+
+
