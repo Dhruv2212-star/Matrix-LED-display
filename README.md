@@ -17,8 +17,6 @@ Solder the components carefully as the small components like capacitors or resis
 
 <img width="452" height="396" alt="PCB" src="https://github.com/user-attachments/assets/fae80aba-a09c-490c-86da-a13df4aa74bf" />
 
-## Assembly render  
-
 
 
 
