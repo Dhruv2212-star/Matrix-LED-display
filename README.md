@@ -18,6 +18,10 @@ Solder the components carefully as the small components like capacitors or resis
 
 <img width="877" height="544" alt="schematic" src="https://github.com/user-attachments/assets/92467ec2-c7d9-48b8-9b36-48db5423cf30" />
 
+## Traced tracks
+
+<img width="478" height="407" alt="tracing F_cu" src="https://github.com/user-attachments/assets/024492d0-b26b-4528-8250-0a4dfa43722e" />
+
 ## Gerber view 
 
 <img width="452" height="396" alt="PCB" src="https://github.com/user-attachments/assets/fae80aba-a09c-490c-86da-a13df4aa74bf" />
