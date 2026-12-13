@@ -4,9 +4,14 @@
 # What is it and how to use it?
 A supper easy and cheap to make display with 64 LEDs to use it- write a code in C++ and flash it onto the RP2040.  
 2 layered PCB makes it supper cheap and the parts used in it are also very easy to source, the entire build closing within 10-15$  
-## Bill of material 
-see the BOM file, it has the necessary component list with values  
-
+## Components 
+1. Micro conrller: Xiao RP2040
+2. LED Driver: MAX7219
+3. 64 SMD LED [3535]  
+4. Custom PCB 
+## Working principle 
+**XIAO RP2040 communicates with MAX7219 driver using serial interface and MAX7219 recives display data from our microcontroller and it manages our display  
+through it's circuitary, this allows the microcontroller to update the display without directly controling each LED individualy.**  
 ## Instructions: 
 Solder the components carefully as the small components like capacitors or resistors can be damanged from high heat for prolonged time 
 ## Schematic 
