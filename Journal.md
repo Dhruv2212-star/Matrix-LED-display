@@ -1,4 +1,4 @@
-# **Note: the time for each journal is at the botttom (it's really small as it got resized during cutting it)**  
+# **Note: the time for each journal is at the botttom (it's really small as it got resized )**  
 
 #  
 <img width="482" height="506" alt="mindmap" src="https://github.com/user-attachments/assets/85b4dbe5-3351-4709-b1a6-2b13df007323" />
