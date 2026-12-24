@@ -3,8 +3,8 @@ CAD source files- https://github.com/Dhruv2212-star/Matrix-LED-display/tree/main
 **a simple 8x8 LED arranged to display a number/character or whatever you want!**  
 
 # What is it and how to use it?
-A supper easy and cheap to make display with 64 LEDs and just a micro controller paired with a LED drivere along with a power chip, that's it! and to use it- write a code in C++ and flash it onto the RP2040.  
-2 layered PCB makes it supper cheap and the parts used in it are also very easy to source, the entire build closing within 10-15$  
+A supper easy to make display with 64 LEDs and just a micro controller paired with a LED drivere along with a power chip, that's it! and to use it- write a code in C++ and flash it onto the RP2040.  
+2 layered PCB makes it supper cheap and the parts used in it are also very easy to source. 
 ## Components 
 1. Micro conrller: Xiao RP2040
 2. LED Driver: MAX7219
